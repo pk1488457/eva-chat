@@ -1,0 +1,5 @@
+{
+  "name": "GenderChat",
+  "description": "A secure chat application with gender-segregated and personality-based rooms.",
+  "requestFramePermissions": []
+}
